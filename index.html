@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost Civilization - Forgotten Temple</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="hud">
+        <div class="brand">LOST CIVILIZATION</div>
+        <div class="mission">
+            <span>MISSION</span>
+            <h3>Find the Ancient Relics</h3>
+            <p id="relicCount">Relics: 0 / 5</p>
+        </div>
+        <div class="location" id="location">THE LOST JUNGLE</div>
+    </div>
+
+    <div id="crosshair">+</div>
+
+    <div id="message">Explore the ancient world...</div>
+
+    <div id="startScreen">
+        <div class="startBox">
+            <p class="smallTitle">AN EPIC ADVENTURE</p>
+            <h1>LOST<br><span>CIVILIZATION</span></h1>
+            <p class="subtitle">THE FORGOTTEN TEMPLE</p>
+            <p class="description">
+                Explore an ancient jungle, discover hidden relics
+                and unlock the forgotten temple.
+            </p>
+            <button id="startBtn">START EXPLORING</button>
+            <p class="controlsInfo">
+                WASD - Move | Mouse - Look | SHIFT - Run<br>
+                SPACE - Jump | E - Enter Temple
+            </p>
+        </div>
+    </div>
+
+    <div id="winScreen" class="hidden">
+        <h1>TEMPLE UNLOCKED!</h1>
+        <p>You discovered the lost civilization!</p>
+        <button onclick="location.reload()">PLAY AGAIN</button>
+    </div>
+
+    <div id="help">
+        <div>W A S D <small>MOVE</small></div>
+        <div>SHIFT <small>RUN</small></div>
+        <div>SPACE <small>JUMP</small></div>
+        <div>MOUSE <small>LOOK</small></div>
+        <div>E <small>INTERACT</small></div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

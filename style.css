@@ -1,0 +1,242 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: #101a12;
+    color: white;
+}
+
+canvas {
+    display: block;
+}
+
+#hud {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    pointer-events: none;
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.65),
+        transparent
+    );
+}
+
+.brand {
+    font-size: 20px;
+    letter-spacing: 5px;
+    font-weight: bold;
+    color: #d9c18a;
+}
+
+.mission {
+    background: rgba(0,0,0,0.55);
+    border: 1px solid #a58a54;
+    padding: 15px 22px;
+    border-radius: 8px;
+    min-width: 210px;
+}
+
+.mission span {
+    color: #c5a66c;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.mission h3 {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+.mission p {
+    color: #d9c18a;
+    font-size: 13px;
+}
+
+.location {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #e4d4a8;
+    margin-top: 8px;
+}
+
+#crosshair {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 24px;
+    color: white;
+    pointer-events: none;
+}
+
+#message {
+    position: absolute;
+    bottom: 110px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,0.7);
+    padding: 12px 25px;
+    border-radius: 6px;
+    color: #e7d19a;
+    font-size: 14px;
+    opacity: 0;
+    transition: opacity 0.3s;
+    text-align: center;
+    pointer-events: none;
+}
+
+#startScreen,
+#winScreen {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.85));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    text-align: center;
+}
+
+.startBox {
+    max-width: 600px;
+    padding: 30px;
+}
+
+.smallTitle {
+    color: #c9a66b;
+    letter-spacing: 7px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.startBox h1 {
+    font-size: clamp(48px, 9vw, 90px);
+    line-height: .9;
+    letter-spacing: 5px;
+}
+
+.startBox h1 span {
+    color: #b49a62;
+}
+
+.subtitle {
+    letter-spacing: 6px;
+    color: #d9c18a;
+    margin-top: 22px;
+}
+
+.description {
+    color: #ccc;
+    line-height: 1.7;
+    margin: 25px auto;
+    max-width: 450px;
+}
+
+button {
+    background: #a88a4d;
+    border: 1px solid #d9bd7b;
+    padding: 17px 40px;
+    color: white;
+    font-size: 14px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #d0ad68;
+    transform: scale(1.05);
+}
+
+.controlsInfo {
+    color: #aaa;
+    font-size: 11px;
+    line-height: 2;
+    margin-top: 30px;
+}
+
+#help {
+    position: absolute;
+    bottom: 20px;
+    left: 25px;
+    display: flex;
+    gap: 10px;
+    pointer-events: none;
+}
+
+#help div {
+    background: rgba(0,0,0,.6);
+    padding: 10px;
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+#help small {
+    display: block;
+    color: #c9a66b;
+    font-size: 9px;
+    margin-top: 5px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#winScreen {
+    flex-direction: column;
+    gap: 25px;
+}
+
+#winScreen h1 {
+    color: #d9bd7b;
+    font-size: clamp(30px, 6vw, 65px);
+}
+
+@media(max-width: 600px) {
+    #hud {
+        padding: 12px;
+    }
+
+    .brand {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .mission {
+        min-width: 130px;
+        padding: 9px;
+    }
+
+    .mission h3 {
+        font-size: 11px;
+    }
+
+    .location {
+        display: none;
+    }
+
+    #help {
+        left: 8px;
+        bottom: 8px;
+        gap: 4px;
+    }
+
+    #help div {
+        padding: 6px;
+        font-size: 9px;
+    }
+}
